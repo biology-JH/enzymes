@@ -111,6 +111,7 @@ function renderVideo(video) {
 
 function renderPart(part, partIndex) {
   const isFirst = partIndex === 0;
+  const isLast = partIndex === parts.length - 1;
   const points = part.points.map((point) => renderPoint(point, partIndex)).join("");
   const videos = part.videos.map(renderVideo).join("");
   const pointMap = `<nav class="point-map" aria-label="${escapeHtml(part.short)} syllabus point navigation"><span>Jump to point</span><div>${part.points.map((point) => `<a href="#${point.code.toLowerCase().replaceAll(".", "-")}">${escapeHtml(point.code)}</a>`).join("")}</div></nav>`;
@@ -119,7 +120,7 @@ function renderPart(part, partIndex) {
     <div class="terms-grid">${keyTerms.map(renderTerm).join("")}</div>
   </section>` : "";
 
-  return `<section class="part-section" id="${part.id}" aria-labelledby="${part.id}-title">
+  return `<section class="part-section${isLast ? " part-section-final" : ""}" id="${part.id}" aria-labelledby="${part.id}-title">
     <div class="part-intro">
       <div class="part-number" aria-hidden="true">0${partIndex + 1}</div>
       <div><p class="section-kicker">${escapeHtml(part.range)}</p><h2 id="${part.id}-title">${escapeHtml(part.short)} <span>${escapeHtml(part.title)}</span></h2></div>
@@ -138,6 +139,7 @@ function renderPart(part, partIndex) {
       </aside>
     </div>
     ${renderReveal("plenary-card", "Plenary", part.plenary.prompt, part.plenary.answer, `${part.id}-plenary`)}
+    ${isLast ? `<div class="creator-credit"><img src="/assets/ms-joyce-ho-giraffe.gif" width="50" height="50" alt="" aria-hidden="true"><strong>Created by Ms. Joyce Ho</strong></div>` : ""}
   </section>`;
 }
 
