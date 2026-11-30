@@ -179,7 +179,7 @@ export const parts = [
       answer: "Competitive inhibitors reversibly occupy the active site and can be outcompeted by high substrate. Non-competitive inhibitors bind elsewhere and reduce activity, so extra substrate does not restore the rate. Feedback is a reversible end-product control of an earlier pathway step. Mechanism-based inhibitors are converted into a reactive form and irreversibly inactivate the enzyme."
     },
     videos: [
-      { title: "Regulation and ligand binding", id: "NXOXZ-kaSVI", caption: "Connect molecular binding to changes in enzyme activity." }
+      { title: "Allosteric regulation and feedback loops", id: "UWrJssS76XE", caption: "See how allosteric regulators and end-product feedback control pathways such as glycolysis." }
     ],
     points: [
       {
