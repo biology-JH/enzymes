@@ -1,4 +1,4 @@
-import { keyTerms, parts } from "/data.js?v=c1-2026-11-30-khan-part2";
+import { keyTerms, parts } from "/data.js?v=c1-2026-12-01-part1-video";
 
 const blog = document.querySelector("#learning-blog");
 const completeStore = "c11-enzyme-lab-mastered";

@@ -33,7 +33,7 @@ export const parts = [
       answer: "Temperature and pH graphs usually rise to an optimum then fall; substrate concentration rises toward a plateau as active sites become saturated. An enzyme lowers activation energy, but does not change the overall energy difference between reactants and products."
     },
     videos: [
-      { title: "Catalase reaction rate", id: "oEKtG-fgI6I", caption: "Watch oxygen form as catalase breaks down hydrogen peroxide." }
+      { title: "Enzymes and activation energy", id: "j00Ep0Byu0Y", caption: "Use the energy-barrier analogy to see how enzymes speed reactions without changing the reactants or products." }
     ],
     points: [
       {
