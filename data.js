@@ -255,7 +255,7 @@ export const parts = [
         text: "When enough end product accumulates, it binds to an early pathway enzyme and reduces its activity. In the isoleucine pathway, isoleucine inhibits threonine deaminase; falling isoleucine lets the pathway resume.",
         focus: "This reversible negative feedback limits unnecessary product synthesis.",
         detail: "This is negative feedback: product accumulation reduces its own synthesis. When product concentration falls, the inhibitor dissociates and the early pathway step recovers.",
-        image: { src: "/assets/feedback-pathway.png", alt: "Metabolic pathway with the final product feeding back to inhibit the first enzyme", caption: "The pathway’s end product switches down an early step" },
+        image: { src: "/assets/feedback-pathway-fixed.svg", alt: "Metabolic pathway from initial substrate through Intermediate A and B to final end-product; the dotted left-pointing feedback arrow ends at Enzyme 1, between the starting substrate and Intermediate A", caption: "The pathway’s end product switches down the first enzyme step" },
         questions: [
           { prompt: "Which enzyme is inhibited by isoleucine in the example pathway?", options: ["Threonine deaminase", "Transpeptidase", "HMG-CoA reductase", "Catalase"], correct: 0, explain: "Isoleucine feeds back to inhibit threonine deaminase." },
           { prompt: "What happens as the end-product level falls?", options: ["The inhibitor can dissociate and pathway activity can return", "The enzyme is always destroyed", "The pathway reverses completely", "Every enzyme denatures"], correct: 0, explain: "Lower isoleucine reduces feedback inhibition, allowing synthesis to resume." }
